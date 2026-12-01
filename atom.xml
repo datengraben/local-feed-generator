@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-11-30T14:54:02.641663+00:00</updated>
+  <updated>2026-12-01T05:28:47.222146+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -496,6 +496,18 @@
     <published>2026-11-23T11:45:03+01:00</published>
   </entry>
   <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Vollsperrung-der-Ederstra%C3%9Fe-wegen-Kanalarbeiten.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77572.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Vollsperrung der Ederstraße wegen Kanalarbeiten</title>
+    <updated>2026-11-19T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Vollsperrung-der-Ederstra%C3%9Fe-wegen-Kanalarbeiten.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77572.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-11-19T00:00:00+01:00</published>
+  </entry>
+  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/SolarLotsen-Gie%C3%9Fen-Erweiterung-des-kostenfreien-Beratungsangebots.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77609.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>SolarLotsen Gießen: Erweiterung des kostenfreien Beratungsangebots</title>
     <updated>2026-11-19T18:49:00+01:00</updated>
@@ -518,18 +530,6 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ausbruch-der-Amerikanischen-Faulbrut-bei-Bienenv%C3%B6lkern-in-der-Stadt-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77610.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-11-19T18:49:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Kanalsanierung-in-der-Jahnstra%C3%9Fe-Umleitung-f%C3%BCr-Buslinie-7.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77611.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Kanalsanierung in der Jahnstraße - Umleitung für Buslinie 7</title>
-    <updated>2026-11-20T17:30:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Kanalsanierung-in-der-Jahnstra%C3%9Fe-Umleitung-f%C3%BCr-Buslinie-7.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77611.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-20T17:30:00+01:00</published>
   </entry>
   <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/W%C3%A4rmepumpen-Infotag-am-1-M%C3%A4rz-2027-in-Gie%C3%9Fen-Kostenlose-Gro%C3%9Fveranstaltung-f%C3%BCr-Hausbesitzende-Eintritt-frei-Anmeldung-erforderlich.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77615.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
