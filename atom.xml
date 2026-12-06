@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-05T21:07:05.558700+00:00</updated>
+  <updated>2026-12-06T11:29:47.549218+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -497,14 +497,14 @@
   <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/interview-au-creux-2026-2027/</id>
     <title>House ist der Puls - &lt;p&gt;&lt;a href="https://stadttheater-giessen.de/de/personen/will...</title>
-    <updated>2026-12-05T21:06:51.881125+01:00</updated>
+    <updated>2026-12-05T21:06:51+01:00</updated>
     <author>
       <name>Stadttheater</name>
       <email>dialog@stadttheater-giessen.de</email>
     </author>
     <link href="http://stadttheater-giessen.de/de/magazin/beitrag/interview-au-creux-2026-2027/"/>
     <category term="kultur"/>
-    <published>2026-12-05T21:06:51.881125+01:00</published>
+    <published>2026-12-05T21:06:51+01:00</published>
   </entry>
   <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/call-for-participants-dido-aeneas-2026-2027/</id>
@@ -517,18 +517,6 @@
     <link href="http://stadttheater-giessen.de/de/magazin/beitrag/call-for-participants-dido-aeneas-2026-2027/"/>
     <category term="kultur"/>
     <published>2026-12-03T23:38:56+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicherheit-entsteht-durch-Zusammenarbeit-Zweites-Forum-Gefahrenabwehr-der-Stadt-Gie%C3%9Fen-setzt-wichtige-Impulse.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77623.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Sicherheit entsteht durch Zusammenarbeit - Zweites Forum Gefahrenabwehr der Stadt Gießen setzt wichtige Impulse</title>
-    <updated>2026-11-23T23:20:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicherheit-entsteht-durch-Zusammenarbeit-Zweites-Forum-Gefahrenabwehr-der-Stadt-Gie%C3%9Fen-setzt-wichtige-Impulse.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77623.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-23T23:20:00+01:00</published>
   </entry>
   <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Internationaler-Tag-gegen-Gewalt-an-Frauen-Gemeinschaftsaktion-und-%C3%B6ffentliche-Gedenkstunde-an-die-Opfer-von-Femiziden.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77624.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
@@ -817,6 +805,18 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Verru%C3%9Ftes-Liebig-Gem%C3%A4lde-wird-mit-Infrarot-wieder-sichtbar.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77689.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-04T21:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsgewinnspiel-2026-Zweiter-Advent.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77629.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Adventsgewinnspiel 2026 - Zweiter Advent</title>
+    <updated>2026-12-06T11:29:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsgewinnspiel-2026-Zweiter-Advent.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77629.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-06T11:29:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
