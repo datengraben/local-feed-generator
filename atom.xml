@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-07T01:43:10.685441+00:00</updated>
+  <updated>2026-12-08T00:21:17.535531+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -519,126 +519,6 @@
     <published>2026-12-03T23:38:56+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Kostenloser-Bus-an-den-Adventswochenenden-und-Park-Ride-Shuttle-an-den-Advents-Samstagen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77622.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Kostenloser Bus an den Adventswochenenden und Park+Ride-Shuttle an den Advents-Samstagen</title>
-    <updated>2026-11-23T00:00:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Kostenloser-Bus-an-den-Adventswochenenden-und-Park-Ride-Shuttle-an-den-Advents-Samstagen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77622.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-23T00:00:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicherheit-entsteht-durch-Zusammenarbeit-Zweites-Forum-Gefahrenabwehr-der-Stadt-Gie%C3%9Fen-setzt-wichtige-Impulse.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77623.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Sicherheit entsteht durch Zusammenarbeit - Zweites Forum Gefahrenabwehr der Stadt Gießen setzt wichtige Impulse</title>
-    <updated>2026-11-23T00:00:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicherheit-entsteht-durch-Zusammenarbeit-Zweites-Forum-Gefahrenabwehr-der-Stadt-Gie%C3%9Fen-setzt-wichtige-Impulse.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77623.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-23T00:00:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Internationaler-Tag-gegen-Gewalt-an-Frauen-Gemeinschaftsaktion-und-%C3%B6ffentliche-Gedenkstunde-an-die-Opfer-von-Femiziden.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77624.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Internationaler Tag gegen Gewalt an Frauen - Gemeinschaftsaktion und öffentliche Gedenkstunde an die Opfer von Femiziden</title>
-    <updated>2026-11-24T19:54:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Internationaler-Tag-gegen-Gewalt-an-Frauen-Gemeinschaftsaktion-und-%C3%B6ffentliche-Gedenkstunde-an-die-Opfer-von-Femiziden.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77624.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-24T19:54:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Digitale-Renten%C3%BCbersicht-b%C3%BCndelt-Altersvorsorge-Anspr%C3%BCche-an-einem-Ort.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77625.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Digitale Rentenübersicht bündelt Altersvorsorge-Ansprüche an einem Ort</title>
-    <updated>2026-11-25T13:51:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Digitale-Renten%C3%BCbersicht-b%C3%BCndelt-Altersvorsorge-Anspr%C3%BCche-an-einem-Ort.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77625.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-25T13:51:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Stromsteuersenkung-d%C3%A4mpft-den-Preisanstieg.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77630.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Stromsteuersenkung dämpft den Preisanstieg</title>
-    <updated>2026-11-25T22:55:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Stromsteuersenkung-d%C3%A4mpft-den-Preisanstieg.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77630.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-25T22:55:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Vorfreude-kleine-%C3%9Cberraschungen-und-ein-herzliches-Willkommen-Der-4-Gie%C3%9Fener-Adventskalender.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77631.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Vorfreude, kleine Überraschungen und ein herzliches Willkommen: Der 4. Gießener Adventskalender</title>
-    <updated>2026-11-26T14:41:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Vorfreude-kleine-%C3%9Cberraschungen-und-ein-herzliches-Willkommen-Der-4-Gie%C3%9Fener-Adventskalender.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77631.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-26T14:41:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Radfahren-bei-Eis-und-Schnee-Winter-Radrouten-Gie%C3%9Fen-online.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77632.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Radfahren bei Eis und Schnee – Winter-Radrouten Gießen online</title>
-    <updated>2026-11-26T14:41:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Radfahren-bei-Eis-und-Schnee-Winter-Radrouten-Gie%C3%9Fen-online.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77632.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-26T14:41:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/17-neue-Integrations-Lotsen-f%C3%BCr-Gie%C3%9Fen-Zertifikate-feierlich-%C3%BCbergeben.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77643.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>17 neue Integrations-Lotsen für Gießen: Zertifikate feierlich übergeben</title>
-    <updated>2026-11-27T17:12:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/17-neue-Integrations-Lotsen-f%C3%BCr-Gie%C3%9Fen-Zertifikate-feierlich-%C3%BCbergeben.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77643.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-27T17:12:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Grundsteuer-B-soll-steigen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77639.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Grundsteuer B soll steigen</title>
-    <updated>2026-11-27T17:12:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Grundsteuer-B-soll-steigen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77639.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-27T17:12:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Online-Beteiligung-auf-Gie%C3%9FenDIREKT-zum-Standortentwicklungskonzept-Sportpark-S%C3%BCd-in-Kleinlinden.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77640.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Online-Beteiligung auf GießenDIREKT zum Standortentwicklungskonzept »Sportpark Süd« in Kleinlinden</title>
-    <updated>2026-11-27T17:12:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Online-Beteiligung-auf-Gie%C3%9FenDIREKT-zum-Standortentwicklungskonzept-Sportpark-S%C3%BCd-in-Kleinlinden.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77640.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-27T17:12:00+01:00</published>
-  </entry>
-  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Auskunfts-und-%C3%9Cbermittlungssperren-k%C3%B6nnen-beantragt-werden.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77628.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>Auskunfts- und Übermittlungssperren können beantragt werden</title>
     <updated>2026-11-29T14:59:00+01:00</updated>
@@ -659,18 +539,6 @@
       <email>info@giessen.de</email>
     </author>
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sauberkeitspaten-sammeln-auch-w%C3%A4hrend-des-Weihnachtsmarktes-M%C3%BCll.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77647.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-30T14:53:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Der-Nikolaus-kommt-mit-dem-Blaulicht-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77648.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Der Nikolaus kommt mit dem Blaulicht!</title>
-    <updated>2026-11-30T14:53:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Der-Nikolaus-kommt-mit-dem-Blaulicht-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77648.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-11-30T14:53:00+01:00</published>
   </entry>
@@ -817,6 +685,138 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsgewinnspiel-2026-Zweiter-Advent.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77629.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-06T11:29:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gut-besuchte-Pankratiuskirche-Stadt-erinnerte-an-den-82-Jahrestag-der-Bombardierung-Gie%C3%9Fens.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77693.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Gut besuchte Pankratiuskirche: Stadt erinnerte an den 82. Jahrestag der Bombardierung Gießens</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gut-besuchte-Pankratiuskirche-Stadt-erinnerte-an-den-82-Jahrestag-der-Bombardierung-Gie%C3%9Fens.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77693.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Versammlungsaufzug-am-8-Dezember-Verkehrsbehinderungen-in-der-Gie%C3%9Fener-Innenstadt-m%C3%B6glich.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77694.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Versammlungsaufzug am 8. Dezember: Verkehrsbehinderungen in der Gießener Innenstadt möglich</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Versammlungsaufzug-am-8-Dezember-Verkehrsbehinderungen-in-der-Gie%C3%9Fener-Innenstadt-m%C3%B6glich.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77694.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/38-ehrenamtlich-aktive-Menschen-aus-Gie%C3%9Fen-erhalten-Auszeichnung.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77696.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>38 ehrenamtlich aktive Menschen aus Gießen erhalten Auszeichnung</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/38-ehrenamtlich-aktive-Menschen-aus-Gie%C3%9Fen-erhalten-Auszeichnung.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77696.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ge%C3%A4nderte-%C3%96ffnungszeiten-im-Abfallwirtschaftszentrum.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77697.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Geänderte Öffnungszeiten im Dezember im Abfallwirtschaftszentrum</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ge%C3%A4nderte-%C3%96ffnungszeiten-im-Abfallwirtschaftszentrum.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77697.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Waldbesucher-werden-um-Vorsicht-und-R%C3%BCcksichtnahme-gebeten.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77698.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Waldbesucher werden um Vorsicht und Rücksichtnahme gebeten</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Waldbesucher-werden-um-Vorsicht-und-R%C3%BCcksichtnahme-gebeten.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77698.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Pr%C3%A4vko-spendet-1-250-Euro-an-den-Elternverein-der-Kinderkrebsstation-Peiper-Einnahmen-aus-kostenlosen-Sicherheitsaktionen-kommen-krebskranken-Kindern-zugute.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77699.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Prävko spendet 1.250 Euro an den Elternverein der Kinderkrebsstation Peiper</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Pr%C3%A4vko-spendet-1-250-Euro-an-den-Elternverein-der-Kinderkrebsstation-Peiper-Einnahmen-aus-kostenlosen-Sicherheitsaktionen-kommen-krebskranken-Kindern-zugute.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77699.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Neues-SWG-Kundenzentrum-Noch-gr%C3%B6%C3%9Fere-Fl%C3%A4che-noch-besserer-Service.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77700.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Neues SWG-Kundenzentrum: Noch größere Fläche, noch besserer Service</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Neues-SWG-Kundenzentrum-Noch-gr%C3%B6%C3%9Fere-Fl%C3%A4che-noch-besserer-Service.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77700.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ans-Schenken-denken-Weihnachtsabos-und-mehr-im-Haus-der-Karten.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77701.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Ans Schenken denken: Weihnachtsabos und mehr im Haus der Karten</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ans-Schenken-denken-Weihnachtsabos-und-mehr-im-Haus-der-Karten.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77701.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Lahntal-Tourismus-Verband-%C3%96kologische-Aufwertung-der-Lahn-erfordert-Augenma%C3%9F-und-umfassende-Interessenabw%C3%A4gung.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77702.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Lahntal Tourismus Verband: Ökologische Aufwertung der Lahn erfordert Augenmaß und umfassende Interessenabwägung</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Lahntal-Tourismus-Verband-%C3%96kologische-Aufwertung-der-Lahn-erfordert-Augenma%C3%9F-und-umfassende-Interessenabw%C3%A4gung.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77702.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Dritte-Chanukkakerze-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt-entz%C3%BCndet.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77704.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Dritte Chanukkakerze auf dem Gießener Weihnachtsmarkt entzündet</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Dritte-Chanukkakerze-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt-entz%C3%BCndet.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77704.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/F%C3%BCr-mehr-Sauberkeit-Altkleidercontainer-auf-%C3%B6ffentlichen-Fl%C3%A4chen-abgebaut.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77687.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Für mehr Sauberkeit: Altkleidercontainer auf öffentlichen Flächen abgebaut</title>
+    <updated>2026-12-07T00:21:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/F%C3%BCr-mehr-Sauberkeit-Altkleidercontainer-auf-%C3%B6ffentlichen-Fl%C3%A4chen-abgebaut.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77687.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:21:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
