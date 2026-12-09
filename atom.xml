@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-08T23:03:20.521469+00:00</updated>
+  <updated>2026-12-09T09:30:39.485434+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -519,18 +519,6 @@
     <published>2026-12-03T23:38:56+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Frische-Einblicke-in-Gie%C3%9Fener-Geschichte-Neues-Stadtf%C3%BChrungsprogramm-2027.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77649.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Frische Einblicke in Gießener Geschichte: Neues Stadtführungsprogramm 2027</title>
-    <updated>2026-11-30T14:53:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Frische-Einblicke-in-Gie%C3%9Fener-Geschichte-Neues-Stadtf%C3%BChrungsprogramm-2027.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77649.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-30T14:53:00+01:00</published>
-  </entry>
-  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Landkreis-zeichnet-Gie%C3%9Fener-Betrieb-als-ersten-Teilhabe-Champion-aus.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77652.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>Landkreis zeichnet Gießener Betrieb als ersten "Teilhabe-Champion" aus</title>
     <updated>2026-11-30T14:53:00+01:00</updated>
@@ -817,6 +805,18 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/-Energiewissen-am-Dienstag-Schimmel-richtig-vorbeugen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77706.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-08T23:03:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicher-und-unbeschwert-durch-die-Weihnachtszeit-Stadtpolizei-verst%C3%A4rkt-Pr%C3%A4senz-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77718.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Sicher und unbeschwert durch die Weihnachtszeit - Stadtpolizei verstärkt Präsenz auf dem Gießener Weihnachtsmarkt</title>
+    <updated>2026-12-09T09:30:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicher-und-unbeschwert-durch-die-Weihnachtszeit-Stadtpolizei-verst%C3%A4rkt-Pr%C3%A4senz-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77718.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-09T09:30:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
