@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-11T07:33:20.962201+00:00</updated>
+  <updated>2026-12-12T01:07:17.038503+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -399,30 +399,6 @@
     <published>2026-12-04T12:52:00+01:00</published>
   </entry>
   <entry>
-    <id>http://stadttheater-giessen.de/de/magazin/beitrag/mussen-alle-marchen-immer-gleich-sein/</id>
-    <title>Müssen alle Märchen immer gleich sein? – 7 Fragen an „Margaret: Heldin für alle Fälle“-Autorin Simone Sterr - &lt;p&gt;Seit Ende September 2026 ist Intendantin Simone Sterr im ...</title>
-    <updated>2026-11-04T18:25:17+01:00</updated>
-    <author>
-      <name>Stadttheater</name>
-      <email>dialog@stadttheater-giessen.de</email>
-    </author>
-    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/mussen-alle-marchen-immer-gleich-sein/"/>
-    <category term="kultur"/>
-    <published>2026-11-04T18:25:17+01:00</published>
-  </entry>
-  <entry>
-    <id>http://stadttheater-giessen.de/de/magazin/beitrag/open-call/</id>
-    <title>Open Call - &lt;p&gt;Das Stadttheater Gießen lädt zur Bewerbung für seine komm...</title>
-    <updated>2026-11-06T11:46:28+01:00</updated>
-    <author>
-      <name>Stadttheater</name>
-      <email>dialog@stadttheater-giessen.de</email>
-    </author>
-    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/open-call/"/>
-    <category term="kultur"/>
-    <published>2026-11-06T11:46:28+01:00</published>
-  </entry>
-  <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/theatertag/</id>
     <title>Theatertag am 20. Dezember - &lt;p&gt;Der nächste Theatertag ist das &lt;a href="/de/veranstaltung...</title>
     <updated>2026-11-13T12:52:28+01:00</updated>
@@ -519,28 +495,28 @@
     <published>2026-12-03T23:38:56+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Landkreis-zeichnet-Gie%C3%9Fener-Betrieb-als-ersten-Teilhabe-Champion-aus.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77652.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Landkreis zeichnet Gießener Betrieb als ersten "Teilhabe-Champion" aus</title>
-    <updated>2026-11-30T14:53:00+01:00</updated>
+    <id>http://stadttheater-giessen.de/de/magazin/beitrag/schiffenberg-classics-philharmonisches-orchester-giessen-erneut-teil-des-kultursommers-2027/</id>
+    <title>Schiffenberg Classics 2027: Stadttheater Gießen beim Kultursommer 2027 auf dem Schiffenberg - &lt;p&gt;Nach dem erfolgreichen Auftakt vergangenen August kehrt d...</title>
+    <updated>2026-12-12T01:07:01.737808+01:00</updated>
     <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
+      <name>Stadttheater</name>
+      <email>dialog@stadttheater-giessen.de</email>
     </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Landkreis-zeichnet-Gie%C3%9Fener-Betrieb-als-ersten-Teilhabe-Champion-aus.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77652.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-11-30T14:53:00+01:00</published>
+    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/schiffenberg-classics-philharmonisches-orchester-giessen-erneut-teil-des-kultursommers-2027/"/>
+    <category term="kultur"/>
+    <published>2026-12-12T01:07:01.737808+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Vogelgrippe-Landwirtschaftsministerium-mit-Appell-an-Gefl%C3%BCgelhalter.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77670.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Vogelgrippe: Landwirtschaftsministerium mit Appell an Geflügelhalter</title>
-    <updated>2026-12-01T01:06:00+01:00</updated>
+    <id>http://stadttheater-giessen.de/de/magazin/beitrag/wir-sitzen-doch-alle-im-selben-zug/</id>
+    <title>Wir sitzen doch alle im selben Zug - &lt;p&gt;„In diesem Zug sind wir alle gleich.“ Diesen Satz sagt de...</title>
+    <updated>2026-12-12T01:07:01.737808+01:00</updated>
     <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
+      <name>Stadttheater</name>
+      <email>dialog@stadttheater-giessen.de</email>
     </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Vogelgrippe-Landwirtschaftsministerium-mit-Appell-an-Gefl%C3%BCgelhalter.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77670.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-01T01:06:00+01:00</published>
+    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/wir-sitzen-doch-alle-im-selben-zug/"/>
+    <category term="kultur"/>
+    <published>2026-12-12T01:07:01.737808+01:00</published>
   </entry>
   <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Wichtige-%C3%84nderungen-im-Jahr-2027-bei-Energie-Heizen-und-Strom.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77671.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
@@ -817,6 +793,30 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Die-wichtigsten-%C3%84nderungen-zum-Fahrplanwechsel-bei-Bus-und-Bahn.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77726.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-10T07:33:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gie%C3%9Fen-zeichnet-sportliche-Imagetr%C3%A4ger-2026-aus.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77727.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Gießen zeichnet sportliche Imageträger 2026 aus</title>
+    <updated>2026-12-11T01:07:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gie%C3%9Fen-zeichnet-sportliche-Imagetr%C3%A4ger-2026-aus.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77727.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-11T01:07:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Jagd-im-Gie%C3%9Fener-Wald.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77722.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Jagd im Gießener Wald</title>
+    <updated>2026-12-11T01:07:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Jagd-im-Gie%C3%9Fener-Wald.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77722.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-11T01:07:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
