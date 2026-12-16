@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-16T04:04:54.228292+00:00</updated>
+  <updated>2026-12-16T15:47:13.816410+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -497,26 +497,14 @@
   <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/liebes-publikum-dezember-2026/</id>
     <title>Klare Positionierung und Solidarität mit den Theatern in Sachsen-Anhalt - &lt;p&gt;In losen Abständen wendet sich Intendantin Simone Sterr a...</title>
-    <updated>2026-12-16T04:04:42.163196+01:00</updated>
+    <updated>2026-12-16T04:04:42+01:00</updated>
     <author>
       <name>Stadttheater</name>
       <email>dialog@stadttheater-giessen.de</email>
     </author>
     <link href="http://stadttheater-giessen.de/de/magazin/beitrag/liebes-publikum-dezember-2026/"/>
     <category term="kultur"/>
-    <published>2026-12-16T04:04:42.163196+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsnachmittag-f%C3%BCr-Seniorinnen-und-Senioren-in-der-Kongresshalle.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77674.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Adventsnachmittag für Seniorinnen und Senioren in der Kongresshalle</title>
-    <updated>2026-12-01T00:00:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsnachmittag-f%C3%BCr-Seniorinnen-und-Senioren-in-der-Kongresshalle.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77674.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-01T00:00:00+01:00</published>
+    <published>2026-12-16T04:04:42+01:00</published>
   </entry>
   <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/%C3%9Cber-150-neue-B%C3%A4ume-f%C3%BCr-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77676.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
@@ -805,6 +793,18 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Mehr-Sauberkeit-im-Seltersweg-Stadt-Gie%C3%9Fen-kennzeichnet-Abfalltonnen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77734.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-14T08:14:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Feierstunde-f%C3%BCr-st%C3%A4dtische-Bedienstete.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77484.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Feierstunde für städtische Bedienstete</title>
+    <updated>2026-12-16T15:46:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Feierstunde-f%C3%BCr-st%C3%A4dtische-Bedienstete.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77484.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-16T15:46:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
