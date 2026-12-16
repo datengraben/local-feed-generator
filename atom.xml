@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-15T08:14:58.798672+00:00</updated>
+  <updated>2026-12-16T04:04:54.228292+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -127,18 +127,6 @@
     <published>2026-11-29T00:00:00+01:00</published>
   </entry>
   <entry>
-    <id>https://universum-giessen.com/2026/07/10/lernorte-in-giessen-die-fuenf-besten-cafes-zum-lernen/</id>
-    <title>Lernorte in Gießen: Die fünf besten Cafés zum Lernen</title>
-    <updated>2026-07-10T00:00:00+02:00</updated>
-    <author>
-      <name>Universum - Onlinemagazin der JLU</name>
-      <email>universum.giessen@gmail.com</email>
-    </author>
-    <link href="https://universum-giessen.com/2026/07/10/lernorte-in-giessen-die-fuenf-besten-cafes-zum-lernen/"/>
-    <category term="uni"/>
-    <published>2026-07-10T00:00:00+02:00</published>
-  </entry>
-  <entry>
     <id>https://universum-giessen.com/2026/07/12/unisex-toiletten-an-der-jlu-ein-menschenrecht-und-demokratisches-grundrecht/</id>
     <title>Unisex-Toiletten an der JLU: „Ein Menschenrecht und demokratisches Grundrecht“</title>
     <updated>2026-07-12T00:00:00+02:00</updated>
@@ -245,6 +233,18 @@
     <link href="https://universum-giessen.com/2026/11/20/lesestoff-zum-kleinen-preis/"/>
     <category term="uni"/>
     <published>2026-11-20T17:30:00+01:00</published>
+  </entry>
+  <entry>
+    <id>https://universum-giessen.com/2026/12/15/weihnachtliche-eindruecke-aus-giessen/</id>
+    <title>Weihnachtliche Eindrücke aus Gießen</title>
+    <updated>2026-12-15T04:04:00+01:00</updated>
+    <author>
+      <name>Universum - Onlinemagazin der JLU</name>
+      <email>universum.giessen@gmail.com</email>
+    </author>
+    <link href="https://universum-giessen.com/2026/12/15/weihnachtliche-eindruecke-aus-giessen/"/>
+    <category term="uni"/>
+    <published>2026-12-15T04:04:00+01:00</published>
   </entry>
   <entry>
     <id>http://giessen.de/Leben/Umwelt-und-Klima/Klimaanpassung/Hitze-und-Trockenheit/Hitzewelle-worauf-man-achten-sollte-.php?object=tx,2874.5&amp;ModID=7&amp;FID=2874.74054.1&amp;NavID=2874.584</id>
@@ -387,30 +387,6 @@
     <published>2026-07-15T00:00:00+02:00</published>
   </entry>
   <entry>
-    <id>https://www.giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Filmabend-im-Museum-Archiv-der-Gammler-Selbstbilder-der-Unangepasstheit-in-Gie%C3%9Fen-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77688.1&amp;NavID=1894.87&amp;call=suche&amp;startkat=2874.229</id>
-    <title>Filmabend im Museum: "Archiv der Gammler. Selbstbilder der Unangepasstheit in Gießen"</title>
-    <updated>2026-12-04T12:52:00+01:00</updated>
-    <author>
-      <name>Oberhessisches Museum</name>
-      <email>museum@giessen.de</email>
-    </author>
-    <link href="https://www.giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Filmabend-im-Museum-Archiv-der-Gammler-Selbstbilder-der-Unangepasstheit-in-Gie%C3%9Fen-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77688.1&amp;NavID=1894.87&amp;call=suche&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-04T12:52:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://stadttheater-giessen.de/de/magazin/beitrag/theatertag/</id>
-    <title>Theatertag am 20. Dezember - &lt;p&gt;Der nächste Theatertag ist das &lt;a href="/de/veranstaltung...</title>
-    <updated>2026-11-13T12:52:28+01:00</updated>
-    <author>
-      <name>Stadttheater</name>
-      <email>dialog@stadttheater-giessen.de</email>
-    </author>
-    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/theatertag/"/>
-    <category term="kultur"/>
-    <published>2026-11-13T12:52:28+01:00</published>
-  </entry>
-  <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/unsere-diesjahrigen-weihnachtsangebote/</id>
     <title>Unsere diesjährigen Weihnachtsangebote - &lt;p&gt;&lt;strong&gt;Jetzt ans Schenken denken&lt;/strong&gt;: Weihnachtssoc...</title>
     <updated>2026-11-17T19:34:51+01:00</updated>
@@ -519,16 +495,64 @@
     <published>2026-12-12T01:07:01+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Filmabend-im-Museum-Archiv-der-Gammler-Selbstbilder-der-Unangepasstheit-in-Gie%C3%9Fen-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77688.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Filmabend im Museum: "Archiv der Gammler. Selbstbilder der Unangepasstheit in Gießen"</title>
-    <updated>2026-12-04T12:52:00+01:00</updated>
+    <id>http://stadttheater-giessen.de/de/magazin/beitrag/liebes-publikum-dezember-2026/</id>
+    <title>Klare Positionierung und Solidarität mit den Theatern in Sachsen-Anhalt - &lt;p&gt;In losen Abständen wendet sich Intendantin Simone Sterr a...</title>
+    <updated>2026-12-16T04:04:42.163196+01:00</updated>
+    <author>
+      <name>Stadttheater</name>
+      <email>dialog@stadttheater-giessen.de</email>
+    </author>
+    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/liebes-publikum-dezember-2026/"/>
+    <category term="kultur"/>
+    <published>2026-12-16T04:04:42.163196+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsnachmittag-f%C3%BCr-Seniorinnen-und-Senioren-in-der-Kongresshalle.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77674.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Adventsnachmittag für Seniorinnen und Senioren in der Kongresshalle</title>
+    <updated>2026-12-01T00:00:00+01:00</updated>
     <author>
       <name>Stadt - Aktuelle Meldungen</name>
       <email>info@giessen.de</email>
     </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Filmabend-im-Museum-Archiv-der-Gammler-Selbstbilder-der-Unangepasstheit-in-Gie%C3%9Fen-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77688.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsnachmittag-f%C3%BCr-Seniorinnen-und-Senioren-in-der-Kongresshalle.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77674.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
-    <published>2026-12-04T12:52:00+01:00</published>
+    <published>2026-12-01T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/%C3%9Cber-150-neue-B%C3%A4ume-f%C3%BCr-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77676.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Über 150 neue Bäume für Gießen</title>
+    <updated>2026-12-02T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/%C3%9Cber-150-neue-B%C3%A4ume-f%C3%BCr-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77676.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-02T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Awareness-Teams-unterst%C3%BCtzen-Besucherinnen-und-Besucher-auf-dem-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77681.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Awareness-Teams unterstützen Besucherinnen und Besucher auf dem Weihnachtsmarkt</title>
+    <updated>2026-12-03T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Awareness-Teams-unterst%C3%BCtzen-Besucherinnen-und-Besucher-auf-dem-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77681.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-03T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Voruntersuchung-zu-einer-Stra%C3%9Fenbahn-in-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77685.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Voruntersuchung: Straßenbahn in Gießen</title>
+    <updated>2026-12-03T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Voruntersuchung-zu-einer-Stra%C3%9Fenbahn-in-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77685.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-03T00:00:00+01:00</published>
   </entry>
   <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Verru%C3%9Ftes-Liebig-Gem%C3%A4lde-wird-mit-Infrarot-wieder-sichtbar.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77689.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
@@ -563,18 +587,6 @@
       <email>info@giessen.de</email>
     </author>
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/38-ehrenamtlich-aktive-Menschen-aus-Gie%C3%9Fen-erhalten-Auszeichnung.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77696.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-07T00:21:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ge%C3%A4nderte-%C3%96ffnungszeiten-im-Abfallwirtschaftszentrum.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77697.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Geänderte Öffnungszeiten im Dezember im Abfallwirtschaftszentrum</title>
-    <updated>2026-12-07T00:21:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ge%C3%A4nderte-%C3%96ffnungszeiten-im-Abfallwirtschaftszentrum.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77697.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-07T00:21:00+01:00</published>
   </entry>
@@ -675,18 +687,6 @@
     <published>2026-12-08T11:37:00+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/-Energiewissen-am-Dienstag-Schimmel-richtig-vorbeugen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77706.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>"Energiewissen am Dienstag": Schimmel richtig vorbeugen</title>
-    <updated>2026-12-08T23:03:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/-Energiewissen-am-Dienstag-Schimmel-richtig-vorbeugen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77706.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-08T23:03:00+01:00</published>
-  </entry>
-  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicher-und-unbeschwert-durch-die-Weihnachtszeit-Stadtpolizei-verst%C3%A4rkt-Pr%C3%A4senz-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77718.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>Sicher und unbeschwert durch die Weihnachtszeit - Stadtpolizei verstärkt Präsenz auf dem Gießener Weihnachtsmarkt</title>
     <updated>2026-12-09T09:30:00+01:00</updated>
@@ -745,18 +745,6 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gie%C3%9Fen-zeichnet-sportliche-Imagetr%C3%A4ger-2026-aus.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77727.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-11T01:07:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsgewinnspiel-2026-Zweiter-Advent.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77629.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Adventsgewinnspiel 2026 – Dritter Advent</title>
-    <updated>2026-12-13T22:33:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsgewinnspiel-2026-Zweiter-Advent.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77629.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-13T22:33:00+01:00</published>
   </entry>
   <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Mehr-Sicherheit-und-direkter-Kontakt-Mobile-Wache-der-Stadtpolizei-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt-im-Einsatz.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77730.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
