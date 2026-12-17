@@ -2,22 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-16T15:47:13.816410+00:00</updated>
+  <updated>2026-12-17T16:15:59.560045+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://www.asta-giessen.de/9880-2/</id>
-    <title>Neuer Beitrag</title>
-    <updated>2025-03-05T00:00:00+01:00</updated>
-    <author>
-      <name>Asta - Uni Gießen</name>
-      <email>info@asta-giessen.de</email>
-    </author>
-    <link href="https://www.asta-giessen.de/9880-2/"/>
-    <category term="uni"/>
-    <published>2025-03-05T00:00:00+01:00</published>
-  </entry>
   <entry>
     <id>https://www.asta-giessen.de/pressemitteilung-sparmassnahmen-an-der-jlu-durch-den-hochschulpakt-und-aufruf-zum-protest-am-28-01-2026/</id>
     <title>Neuer Beitrag</title>
@@ -125,6 +113,18 @@
     <link href="https://www.asta-giessen.de/adventsgewinnspiel-2026/"/>
     <category term="uni"/>
     <published>2026-11-29T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>https://www.asta-giessen.de/aenderungen-der-buerooeffnungszeiten-wir-machen-winterpause/</id>
+    <title>Neuer Beitrag</title>
+    <updated>2026-12-17T16:15:00+01:00</updated>
+    <author>
+      <name>Asta - Uni Gießen</name>
+      <email>info@asta-giessen.de</email>
+    </author>
+    <link href="https://www.asta-giessen.de/aenderungen-der-buerooeffnungszeiten-wir-machen-winterpause/"/>
+    <category term="uni"/>
+    <published>2026-12-17T16:15:00+01:00</published>
   </entry>
   <entry>
     <id>https://universum-giessen.com/2026/07/12/unisex-toiletten-an-der-jlu-ein-menschenrecht-und-demokratisches-grundrecht/</id>
@@ -507,18 +507,6 @@
     <published>2026-12-16T04:04:42+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/%C3%9Cber-150-neue-B%C3%A4ume-f%C3%BCr-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77676.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Über 150 neue Bäume für Gießen</title>
-    <updated>2026-12-02T00:00:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/%C3%9Cber-150-neue-B%C3%A4ume-f%C3%BCr-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77676.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-02T00:00:00+01:00</published>
-  </entry>
-  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Awareness-Teams-unterst%C3%BCtzen-Besucherinnen-und-Besucher-auf-dem-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77681.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>Awareness-Teams unterstützen Besucherinnen und Besucher auf dem Weihnachtsmarkt</title>
     <updated>2026-12-03T00:00:00+01:00</updated>
@@ -805,6 +793,18 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Feierstunde-f%C3%BCr-st%C3%A4dtische-Bedienstete.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77484.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-16T15:46:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Schilderbr%C3%BCcken-zur%C3%BCckgebaut.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77743.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Schilderbrücken werden zurückgebaut</title>
+    <updated>2026-12-17T16:15:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Schilderbr%C3%BCcken-zur%C3%BCckgebaut.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77743.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-17T16:15:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
