@@ -2,22 +2,10 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-17T16:15:59.560045+00:00</updated>
+  <updated>2026-12-18T00:10:24.560310+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
-  <entry>
-    <id>https://www.asta-giessen.de/pressemitteilung-sparmassnahmen-an-der-jlu-durch-den-hochschulpakt-und-aufruf-zum-protest-am-28-01-2026/</id>
-    <title>Neuer Beitrag</title>
-    <updated>2025-12-17T00:00:00+01:00</updated>
-    <author>
-      <name>Asta - Uni Gießen</name>
-      <email>info@asta-giessen.de</email>
-    </author>
-    <link href="https://www.asta-giessen.de/pressemitteilung-sparmassnahmen-an-der-jlu-durch-den-hochschulpakt-und-aufruf-zum-protest-am-28-01-2026/"/>
-    <category term="uni"/>
-    <published>2025-12-17T00:00:00+01:00</published>
-  </entry>
   <entry>
     <id>https://www.asta-giessen.de/infovortrag-rund-um-die-erste-wohnung/</id>
     <title>Neuer Beitrag</title>
@@ -125,6 +113,18 @@
     <link href="https://www.asta-giessen.de/aenderungen-der-buerooeffnungszeiten-wir-machen-winterpause/"/>
     <category term="uni"/>
     <published>2026-12-17T16:15:00+01:00</published>
+  </entry>
+  <entry>
+    <id>https://www.asta-giessen.de/stellungnahme-referentenentwurf-hesshg/</id>
+    <title>Neuer Beitrag</title>
+    <updated>2026-12-17T00:10:00+01:00</updated>
+    <author>
+      <name>Asta - Uni Gießen</name>
+      <email>info@asta-giessen.de</email>
+    </author>
+    <link href="https://www.asta-giessen.de/stellungnahme-referentenentwurf-hesshg/"/>
+    <category term="uni"/>
+    <published>2026-12-17T00:10:00+01:00</published>
   </entry>
   <entry>
     <id>https://universum-giessen.com/2026/07/12/unisex-toiletten-an-der-jlu-ein-menschenrecht-und-demokratisches-grundrecht/</id>
