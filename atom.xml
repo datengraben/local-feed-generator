@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-18T00:10:24.560310+00:00</updated>
+  <updated>2026-12-18T06:11:56.726563+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -507,18 +507,6 @@
     <published>2026-12-16T04:04:42+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Awareness-Teams-unterst%C3%BCtzen-Besucherinnen-und-Besucher-auf-dem-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77681.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Awareness-Teams unterstützen Besucherinnen und Besucher auf dem Weihnachtsmarkt</title>
-    <updated>2026-12-03T00:00:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Awareness-Teams-unterst%C3%BCtzen-Besucherinnen-und-Besucher-auf-dem-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77681.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-03T00:00:00+01:00</published>
-  </entry>
-  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Voruntersuchung-zu-einer-Stra%C3%9Fenbahn-in-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77685.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>Voruntersuchung: Straßenbahn in Gießen</title>
     <updated>2026-12-03T00:00:00+01:00</updated>
@@ -805,6 +793,18 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Schilderbr%C3%BCcken-zur%C3%BCckgebaut.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77743.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-17T16:15:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Am-Weihnachtsfeiertag-kein-Wochenmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77302.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Am Weihnachtsfeiertag kein Wochenmarkt</title>
+    <updated>2026-12-18T06:11:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Am-Weihnachtsfeiertag-kein-Wochenmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77302.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-18T06:11:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
