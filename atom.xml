@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-18T06:11:56.726563+00:00</updated>
+  <updated>2026-12-18T18:37:30.323560+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -387,18 +387,6 @@
     <published>2026-07-15T00:00:00+02:00</published>
   </entry>
   <entry>
-    <id>http://stadttheater-giessen.de/de/magazin/beitrag/unsere-diesjahrigen-weihnachtsangebote/</id>
-    <title>Unsere diesjährigen Weihnachtsangebote - &lt;p&gt;&lt;strong&gt;Jetzt ans Schenken denken&lt;/strong&gt;: Weihnachtssoc...</title>
-    <updated>2026-11-17T19:34:51+01:00</updated>
-    <author>
-      <name>Stadttheater</name>
-      <email>dialog@stadttheater-giessen.de</email>
-    </author>
-    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/unsere-diesjahrigen-weihnachtsangebote/"/>
-    <category term="kultur"/>
-    <published>2026-11-17T19:34:51+01:00</published>
-  </entry>
-  <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/weil-es-in-alle-herzen-passt/</id>
     <title>Weil es in alle Herzen passt - &lt;p&gt;Am Freitag, den 20. November, feiert „&lt;a href="/de/verans...</title>
     <updated>2026-11-18T11:03:29+01:00</updated>
@@ -507,40 +495,16 @@
     <published>2026-12-16T04:04:42+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Voruntersuchung-zu-einer-Stra%C3%9Fenbahn-in-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77685.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Voruntersuchung: Straßenbahn in Gießen</title>
-    <updated>2026-12-03T00:00:00+01:00</updated>
+    <id>http://stadttheater-giessen.de/de/magazin/beitrag/unsere-diesjahrigen-weihnachtsangebote/</id>
+    <title>Unsere diesjährigen Weihnachtsangebote - &lt;p&gt;&lt;strong&gt;Jetzt ans Schenken denken&lt;/strong&gt;: Weihnachtssoc...</title>
+    <updated>2026-11-17T19:34:51+01:00</updated>
     <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
+      <name>Stadttheater</name>
+      <email>dialog@stadttheater-giessen.de</email>
     </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Voruntersuchung-zu-einer-Stra%C3%9Fenbahn-in-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77685.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-03T00:00:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Verru%C3%9Ftes-Liebig-Gem%C3%A4lde-wird-mit-Infrarot-wieder-sichtbar.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77689.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Rechtsmedizin im Liebig-Laboratorium: Verrußtes Gemälde wird mit Infrarot wieder sichtbar</title>
-    <updated>2026-12-04T21:21:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Verru%C3%9Ftes-Liebig-Gem%C3%A4lde-wird-mit-Infrarot-wieder-sichtbar.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77689.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-04T21:21:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gut-besuchte-Pankratiuskirche-Stadt-erinnerte-an-den-82-Jahrestag-der-Bombardierung-Gie%C3%9Fens.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77693.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Gut besuchte Pankratiuskirche: Stadt erinnerte an den 82. Jahrestag der Bombardierung Gießens</title>
-    <updated>2026-12-07T00:21:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gut-besuchte-Pankratiuskirche-Stadt-erinnerte-an-den-82-Jahrestag-der-Bombardierung-Gie%C3%9Fens.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77693.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-07T00:21:00+01:00</published>
+    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/unsere-diesjahrigen-weihnachtsangebote/"/>
+    <category term="kultur"/>
+    <published>2026-11-17T19:34:51+01:00</published>
   </entry>
   <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/38-ehrenamtlich-aktive-Menschen-aus-Gie%C3%9Fen-erhalten-Auszeichnung.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77696.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
@@ -795,6 +759,18 @@
     <published>2026-12-17T16:15:00+01:00</published>
   </entry>
   <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Weil-die-Baugenehmigung-fehlt-Nutzungsverbot-f%C3%BCr-Substitutionspraxis.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77759.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Weil die Baugenehmigung fehlt: Nutzungsverbot für Substitutionspraxis</title>
+    <updated>2026-12-18T18:37:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Weil-die-Baugenehmigung-fehlt-Nutzungsverbot-f%C3%BCr-Substitutionspraxis.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77759.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-18T18:37:00+01:00</published>
+  </entry>
+  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Am-Weihnachtsfeiertag-kein-Wochenmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77302.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>Am Weihnachtsfeiertag kein Wochenmarkt</title>
     <updated>2026-12-18T06:11:00+01:00</updated>
@@ -805,6 +781,30 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Am-Weihnachtsfeiertag-kein-Wochenmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77302.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-18T06:11:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Verwaltung-fordert-niemals-zum-Senden-von-Personendaten-per-Handy-Chat-auf.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77760.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Verwaltung fordert niemals zum Senden von Personendaten per Handy-Chat auf</title>
+    <updated>2026-12-18T18:37:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Verwaltung-fordert-niemals-zum-Senden-von-Personendaten-per-Handy-Chat-auf.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77760.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-18T18:37:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Im-Rathaus-teilweise-eingeschr%C3%A4nkte-%C3%96ffnungszeiten-rund-um-Weihnachten-und-Neujahr.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77703.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Im Rathaus teilweise verkürzte Öffnungszeiten rund um Weihnachten und Neujahr</title>
+    <updated>2026-12-18T18:37:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Im-Rathaus-teilweise-eingeschr%C3%A4nkte-%C3%96ffnungszeiten-rund-um-Weihnachten-und-Neujahr.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77703.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-18T18:37:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
