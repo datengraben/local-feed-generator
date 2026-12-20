@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-19T13:49:35.073324+00:00</updated>
+  <updated>2026-12-20T11:36:30.543108+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -507,18 +507,6 @@
     <published>2026-11-17T19:34:51+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gut-besuchte-Pankratiuskirche-Stadt-erinnerte-an-den-82-Jahrestag-der-Bombardierung-Gie%C3%9Fens.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77693.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Gut besuchte Pankratiuskirche: Stadt erinnerte an den 82. Jahrestag der Bombardierung Gießens</title>
-    <updated>2026-12-07T00:00:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gut-besuchte-Pankratiuskirche-Stadt-erinnerte-an-den-82-Jahrestag-der-Bombardierung-Gie%C3%9Fens.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77693.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-07T00:00:00+01:00</published>
-  </entry>
-  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/38-ehrenamtlich-aktive-Menschen-aus-Gie%C3%9Fen-erhalten-Auszeichnung.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77696.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>38 ehrenamtlich aktive Menschen aus Gießen erhalten Auszeichnung</title>
     <updated>2026-12-07T00:21:00+01:00</updated>
@@ -805,6 +793,18 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Im-Rathaus-teilweise-eingeschr%C3%A4nkte-%C3%96ffnungszeiten-rund-um-Weihnachten-und-Neujahr.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77703.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-18T18:37:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsgewinnspiel-2026-Vierter-Advent.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77629.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Adventsgewinnspiel 2026 – Vierten Advent</title>
+    <updated>2026-12-20T11:36:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Adventsgewinnspiel-2026-Vierter-Advent.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77629.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-20T11:36:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
