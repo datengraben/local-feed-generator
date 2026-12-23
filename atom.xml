@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-21T16:35:50.639684+00:00</updated>
+  <updated>2026-12-23T15:28:50.541292+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -387,18 +387,6 @@
     <published>2026-07-15T00:00:00+02:00</published>
   </entry>
   <entry>
-    <id>http://stadttheater-giessen.de/de/magazin/beitrag/weil-es-in-alle-herzen-passt/</id>
-    <title>Weil es in alle Herzen passt - &lt;p&gt;Am Freitag, den 20. November, feiert „&lt;a href="/de/verans...</title>
-    <updated>2026-11-18T11:03:29+01:00</updated>
-    <author>
-      <name>Stadttheater</name>
-      <email>dialog@stadttheater-giessen.de</email>
-    </author>
-    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/weil-es-in-alle-herzen-passt/"/>
-    <category term="kultur"/>
-    <published>2026-11-18T11:03:29+01:00</published>
-  </entry>
-  <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/transgender-day-of-remembrance-ein-tag-der-solidaritat-der-trauer-und-der-hoffnung/</id>
     <title>Transgender Day of Remembrance – Ein Tag der Solidarität, der Trauer und der Hoffnung - &lt;p&gt;Am 20.11. ist der „Transgender Day of Remembrance“ (TdoR)...</title>
     <updated>2026-11-20T17:30:41+01:00</updated>
@@ -421,18 +409,6 @@
     <link href="http://stadttheater-giessen.de/de/magazin/beitrag/interview-tulipatan/"/>
     <category term="kultur"/>
     <published>2026-11-25T22:55:44+01:00</published>
-  </entry>
-  <entry>
-    <id>http://stadttheater-giessen.de/de/magazin/beitrag/sonderoffnungszeiten-im-haus-der-karten/</id>
-    <title>Sonderöffnungszeiten im Haus der Karten - &lt;p&gt;An allen &lt;strong&gt;Adventssamstagen &lt;/strong&gt;verlängern wir...</title>
-    <updated>2026-11-23T11:45:03+01:00</updated>
-    <author>
-      <name>Stadttheater</name>
-      <email>dialog@stadttheater-giessen.de</email>
-    </author>
-    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/sonderoffnungszeiten-im-haus-der-karten/"/>
-    <category term="kultur"/>
-    <published>2026-11-23T11:45:03+01:00</published>
   </entry>
   <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/interview-au-creux-2026-2027/</id>
@@ -471,6 +447,18 @@
     <published>2026-12-12T01:07:01+01:00</published>
   </entry>
   <entry>
+    <id>http://stadttheater-giessen.de/de/magazin/beitrag/sonderoffnungszeiten-im-haus-der-karten/</id>
+    <title>Geschenkideen im Haus der Karten - &lt;p&gt;Noch bis 24. Dezember um 14:00 Uhr hat das Haus der Karte...</title>
+    <updated>2026-11-23T11:45:03+01:00</updated>
+    <author>
+      <name>Stadttheater</name>
+      <email>dialog@stadttheater-giessen.de</email>
+    </author>
+    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/sonderoffnungszeiten-im-haus-der-karten/"/>
+    <category term="kultur"/>
+    <published>2026-11-23T11:45:03+01:00</published>
+  </entry>
+  <entry>
     <id>http://stadttheater-giessen.de/de/magazin/beitrag/wir-sitzen-doch-alle-im-selben-zug/</id>
     <title>Wir sitzen doch alle im selben Zug - &lt;p&gt;„In diesem Zug sind wir alle gleich.“ Diesen Satz sagt de...</title>
     <updated>2026-12-12T01:07:01+01:00</updated>
@@ -505,6 +493,318 @@
     <link href="http://stadttheater-giessen.de/de/magazin/beitrag/unsere-diesjahrigen-weihnachtsangebote/"/>
     <category term="kultur"/>
     <published>2026-11-17T19:34:51+01:00</published>
+  </entry>
+  <entry>
+    <id>http://stadttheater-giessen.de/de/magazin/beitrag/der-abend-begleitet-mich-und-ich-begleite-ihn-und-wir-verandern-uns-gegenseitig/</id>
+    <title>"Der Abend begleitet mich und ich begleite ihn und wir verändern uns gegenseitig" - &lt;p&gt;Max Koltai präsentiert in der Reihe &lt;strong&gt;"Machen!"&lt;/st...</title>
+    <updated>2026-12-23T15:28:39.217782+01:00</updated>
+    <author>
+      <name>Stadttheater</name>
+      <email>dialog@stadttheater-giessen.de</email>
+    </author>
+    <link href="http://stadttheater-giessen.de/de/magazin/beitrag/der-abend-begleitet-mich-und-ich-begleite-ihn-und-wir-verandern-uns-gegenseitig/"/>
+    <category term="kultur"/>
+    <published>2026-12-23T15:28:39.217782+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Stadt-bewirbt-sich-im-Bundesprogramm-Sanierung-kommunaler-Sportst%C3%A4tten-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77705.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Stadt bewirbt sich im Bundesprogramm »Sanierung kommunaler Sportstätten«</title>
+    <updated>2026-12-08T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Stadt-bewirbt-sich-im-Bundesprogramm-Sanierung-kommunaler-Sportst%C3%A4tten-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77705.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-08T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicher-und-unbeschwert-durch-die-Weihnachtszeit-Stadtpolizei-verst%C3%A4rkt-Pr%C3%A4senz-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77718.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Sicher und unbeschwert durch die Weihnachtszeit - Stadtpolizei verstärkt Präsenz auf dem Gießener Weihnachtsmarkt</title>
+    <updated>2026-12-09T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Sicher-und-unbeschwert-durch-die-Weihnachtszeit-Stadtpolizei-verst%C3%A4rkt-Pr%C3%A4senz-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77718.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-09T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gut-vorbereitet-in-den-Winter-Winterdienst-sorgt-f%C3%BCr-sichere-Stra%C3%9Fen-und-Gehwege.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77723.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Gut vorbereitet in den Winter: Winterdienst sorgt für sichere Straßen und Gehwege</title>
+    <updated>2026-12-10T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gut-vorbereitet-in-den-Winter-Winterdienst-sorgt-f%C3%BCr-sichere-Stra%C3%9Fen-und-Gehwege.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77723.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-10T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gie%C3%9Fen-nimmt-an-bundesweiter-Ern%C3%A4hrungsstudie-nemo-teil.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77724.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Gießen nimmt an bundesweiter Ernährungsstudie nemo teil</title>
+    <updated>2026-12-10T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gie%C3%9Fen-nimmt-an-bundesweiter-Ern%C3%A4hrungsstudie-nemo-teil.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77724.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-10T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Die-wichtigsten-%C3%84nderungen-zum-Fahrplanwechsel-bei-Bus-und-Bahn.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77726.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Die wichtigsten Änderungen zum Fahrplanwechsel bei Bus und Bahn</title>
+    <updated>2026-12-10T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Die-wichtigsten-%C3%84nderungen-zum-Fahrplanwechsel-bei-Bus-und-Bahn.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77726.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-10T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gie%C3%9Fen-zeichnet-sportliche-Imagetr%C3%A4ger-2026-aus.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77727.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Gießen zeichnet sportliche Imageträger 2026 aus</title>
+    <updated>2026-12-11T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gie%C3%9Fen-zeichnet-sportliche-Imagetr%C3%A4ger-2026-aus.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77727.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-11T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Mehr-Sicherheit-und-direkter-Kontakt-Mobile-Wache-der-Stadtpolizei-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt-im-Einsatz.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77730.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Mehr Sicherheit und direkter Kontakt: Mobile Wache der Stadtpolizei auf dem Gießener Weihnachtsmarkt im Einsatz</title>
+    <updated>2026-12-14T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Mehr-Sicherheit-und-direkter-Kontakt-Mobile-Wache-der-Stadtpolizei-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt-im-Einsatz.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77730.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-14T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/What-s-next-Jahresprogramm-2027.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77731.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>What's next? Jahresprogramm 2027</title>
+    <updated>2026-12-14T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/What-s-next-Jahresprogramm-2027.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77731.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-14T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ein-gro%C3%9Fartiges-Konzerterlebnis-kehrt-zur%C3%BCck-Schiffenberg-Classics-2027.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77732.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Ein großartiges Konzerterlebnis kehrt zurück: »Schiffenberg Classics« 2027</title>
+    <updated>2026-12-14T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Ein-gro%C3%9Fartiges-Konzerterlebnis-kehrt-zur%C3%BCck-Schiffenberg-Classics-2027.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77732.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-14T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Street-Art-als-Sammlerobjekt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77733.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Street-Art als Sammlerobjekt</title>
+    <updated>2026-12-14T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Street-Art-als-Sammlerobjekt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77733.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-14T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Mehr-Sauberkeit-im-Seltersweg-Stadt-Gie%C3%9Fen-kennzeichnet-Abfalltonnen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77734.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Mehr Sauberkeit im Seltersweg - Stadt Gießen kennzeichnet Abfalltonnen</title>
+    <updated>2026-12-14T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Mehr-Sauberkeit-im-Seltersweg-Stadt-Gie%C3%9Fen-kennzeichnet-Abfalltonnen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77734.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-14T00:00:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Feierstunde-f%C3%BCr-st%C3%A4dtische-Bedienstete.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77484.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Feierstunde für städtische Bedienstete</title>
+    <updated>2026-12-16T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Feierstunde-f%C3%BCr-st%C3%A4dtische-Bedienstete.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77484.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-16T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Weil-die-Baugenehmigung-fehlt-Nutzungsverbot-f%C3%BCr-Substitutionspraxis.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77759.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Weil die Baugenehmigung fehlt: Nutzungsverbot für Substitutionspraxis</title>
+    <updated>2026-12-18T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Weil-die-Baugenehmigung-fehlt-Nutzungsverbot-f%C3%BCr-Substitutionspraxis.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77759.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-18T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Am-Weihnachtsfeiertag-kein-Wochenmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77302.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Am Weihnachtsfeiertag kein Wochenmarkt</title>
+    <updated>2026-12-18T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Am-Weihnachtsfeiertag-kein-Wochenmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77302.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-18T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Verwaltung-fordert-niemals-zum-Senden-von-Personendaten-per-Handy-Chat-auf.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77760.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Verwaltung fordert niemals zum Senden von Personendaten per Handy-Chat auf</title>
+    <updated>2026-12-18T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Verwaltung-fordert-niemals-zum-Senden-von-Personendaten-per-Handy-Chat-auf.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77760.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-18T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Stadtrat-Arman-w%C3%BCrdigt-Dr-Georgia-Rakelmann-f%C3%BCr-ehrenamtliches-Engagement.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77763.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Stadtrat Arman würdigt Dr. Rakelmann für ehrenamtliches Engagement</title>
+    <updated>2026-12-21T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Stadtrat-Arman-w%C3%BCrdigt-Dr-Georgia-Rakelmann-f%C3%BCr-ehrenamtliches-Engagement.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77763.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-21T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Banner-Sch%C3%A4men-m%C3%BCssen-sich-die-T%C3%A4ter-Nicht-du-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77762.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Banner: »Schämen müssen sich die Täter - Nicht du!«</title>
+    <updated>2026-12-21T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Banner-Sch%C3%A4men-m%C3%BCssen-sich-die-T%C3%A4ter-Nicht-du-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77762.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-21T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/SWG-geben-Stromsteuersenkung-weiter.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77764.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>SWG geben Stromsteuersenkung weiter</title>
+    <updated>2026-12-21T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/SWG-geben-Stromsteuersenkung-weiter.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77764.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-21T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Voruntersuchung-zu-einer-Stra%C3%9Fenbahn-in-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77685.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Voruntersuchung: Straßenbahn in Gießen</title>
+    <updated>2026-12-21T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Voruntersuchung-zu-einer-Stra%C3%9Fenbahn-in-Gie%C3%9Fen.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77685.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-21T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/TSG-Blau-Gold-Gie%C3%9Fen-bezieht-im-Januar-neue-R%C3%A4umlichkeiten.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77769.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>TSG Blau-Gold Gießen bezieht im Januar neue Räumlichkeiten</title>
+    <updated>2026-12-22T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/TSG-Blau-Gold-Gie%C3%9Fen-bezieht-im-Januar-neue-R%C3%A4umlichkeiten.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77769.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-22T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Der-Abfuhrkalender-f%C3%BCr-2027-ist-da.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77766.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Der Abfuhrkalender für 2027 ist da</title>
+    <updated>2026-12-22T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Der-Abfuhrkalender-f%C3%BCr-2027-ist-da.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77766.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-22T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Busumleitung-an-Silvester.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77768.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Alter Steinbacher Weg und Rathenaustraße an Silvester teilweise gesperrt - Busverkehr in Neujahrsnacht </title>
+    <updated>2026-12-22T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Busumleitung-an-Silvester.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77768.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-22T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gl%C3%BChweinquiz-und-Geschenketauschaktion-in-der-Innenstadt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77770.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Glühweinquiz und Geschenketauschaktion in der Innenstadt</title>
+    <updated>2026-12-22T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Gl%C3%BChweinquiz-und-Geschenketauschaktion-in-der-Innenstadt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77770.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-22T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Netanya-Schilder-wieder-an-Gie%C3%9Fens-Ortseing%C3%A4ngen-angebracht.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77774.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>An Gießens Ortseingängen hängen wieder Netanya-Schilder</title>
+    <updated>2026-12-23T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Netanya-Schilder-wieder-an-Gie%C3%9Fens-Ortseing%C3%A4ngen-angebracht.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77774.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-23T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Im-Rathaus-teilweise-eingeschr%C3%A4nkte-%C3%96ffnungszeiten-rund-um-Weihnachten-und-Neujahr.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77703.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Im Rathaus teilweise verkürzte Öffnungszeiten rund um Weihnachten und Neujahr</title>
+    <updated>2026-12-23T15:28:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Im-Rathaus-teilweise-eingeschr%C3%A4nkte-%C3%96ffnungszeiten-rund-um-Weihnachten-und-Neujahr.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77703.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-23T15:28:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
