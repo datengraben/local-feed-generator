@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-25T09:51:39.167623+00:00</updated>
+  <updated>2026-12-26T16:00:17.923183+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -507,6 +507,18 @@
     <published>2026-12-23T15:28:39+01:00</published>
   </entry>
   <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/F%C3%BCr-mehr-Sauberkeit-Altkleidercontainer-auf-%C3%B6ffentlichen-Fl%C3%A4chen-abgebaut.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77687.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Für mehr Sauberkeit: Altkleidercontainer auf öffentlichen Flächen abgebaut</title>
+    <updated>2026-12-07T00:00:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/F%C3%BCr-mehr-Sauberkeit-Altkleidercontainer-auf-%C3%B6ffentlichen-Fl%C3%A4chen-abgebaut.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77687.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-07T00:00:00+01:00</published>
+  </entry>
+  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Stadt-bewirbt-sich-im-Bundesprogramm-Sanierung-kommunaler-Sportst%C3%A4tten-.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77705.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>Stadt bewirbt sich im Bundesprogramm »Sanierung kommunaler Sportstätten«</title>
     <updated>2026-12-08T00:00:00+01:00</updated>
@@ -659,18 +671,6 @@
       <email>info@giessen.de</email>
     </author>
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Weil-die-Baugenehmigung-fehlt-Nutzungsverbot-f%C3%BCr-Substitutionspraxis.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77759.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-18T15:28:00+01:00</published>
-  </entry>
-  <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Am-Weihnachtsfeiertag-kein-Wochenmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77302.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Am Weihnachtsfeiertag kein Wochenmarkt</title>
-    <updated>2026-12-18T15:28:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Am-Weihnachtsfeiertag-kein-Wochenmarkt.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77302.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-18T15:28:00+01:00</published>
   </entry>
