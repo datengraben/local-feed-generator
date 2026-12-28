@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="de">
   <id>http://datengraben.com/lokal</id>
   <title>Gießen lokal</title>
-  <updated>2026-12-28T04:40:39.735300+00:00</updated>
+  <updated>2026-12-28T13:53:28.518509+00:00</updated>
   <link href="http://datengraben.com" rel="alternate"/>
   <link href="http://datengraben.com/giessen-aktuelles.atom.xml" rel="self"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
@@ -507,18 +507,6 @@
     <published>2026-12-23T15:28:39+01:00</published>
   </entry>
   <entry>
-    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Dritte-Chanukkakerze-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt-entz%C3%BCndet.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77704.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
-    <title>Dritte Chanukkakerze auf dem Gießener Weihnachtsmarkt entzündet</title>
-    <updated>2026-12-07T00:00:00+01:00</updated>
-    <author>
-      <name>Stadt - Aktuelle Meldungen</name>
-      <email>info@giessen.de</email>
-    </author>
-    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Dritte-Chanukkakerze-auf-dem-Gie%C3%9Fener-Weihnachtsmarkt-entz%C3%BCndet.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77704.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
-    <category term="stadt"/>
-    <published>2026-12-07T00:00:00+01:00</published>
-  </entry>
-  <entry>
     <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/F%C3%BCr-mehr-Sauberkeit-Altkleidercontainer-auf-%C3%B6ffentlichen-Fl%C3%A4chen-abgebaut.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77687.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
     <title>Für mehr Sauberkeit: Altkleidercontainer auf öffentlichen Flächen abgebaut</title>
     <updated>2026-12-07T00:00:00+01:00</updated>
@@ -805,6 +793,18 @@
     <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Im-Rathaus-teilweise-eingeschr%C3%A4nkte-%C3%96ffnungszeiten-rund-um-Weihnachten-und-Neujahr.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77703.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
     <category term="stadt"/>
     <published>2026-12-23T15:28:00+01:00</published>
+  </entry>
+  <entry>
+    <id>http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Von-Messe-bis-Museumsfest-Gie%C3%9Fen-Marketing-gibt-Ausblick-auf-das-neue-Jahr.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77776.1&amp;NavID=1894.87&amp;startkat=2874.229</id>
+    <title>Von Messe bis Museumsfest: Gießen Marketing gibt Ausblick auf das neue Jahr</title>
+    <updated>2026-12-28T13:53:00+01:00</updated>
+    <author>
+      <name>Stadt - Aktuelle Meldungen</name>
+      <email>info@giessen.de</email>
+    </author>
+    <link href="http://giessen.de/Rathaus/Newsroom/Aktuelle-Meldungen/Von-Messe-bis-Museumsfest-Gie%C3%9Fen-Marketing-gibt-Ausblick-auf-das-neue-Jahr.php?object=tx,2874.5.1&amp;ModID=7&amp;FID=2874.77776.1&amp;NavID=1894.87&amp;startkat=2874.229"/>
+    <category term="stadt"/>
+    <published>2026-12-28T13:53:00+01:00</published>
   </entry>
   <entry>
     <id>https://werkstattkirche.de/kleidertauschparty-im-jokus/</id>
